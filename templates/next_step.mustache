@@ -1,0 +1,58 @@
+{{!
+    This file is part of Moodle - https://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <https://www.gnu.org/licenses/>.
+}}
+{{!
+    @template block_kenda_nextup/next_step
+
+    The next step in a course and how much of it is done.
+
+    Context variables required for this template:
+    * course - Name of the course as HTML, empty in the course itself.
+    * courseurl - Address of the course.
+    * next - The next step, optional: name as HTML, type, url.
+    * locked - The first step that is not open yet, if there is no other: name and reason as HTML.
+    * alldone - Whether everything is done.
+    * done - How much is done, as text.
+    * parts - The parts of the bar: percent.
+
+    Example context (json):
+    {
+        "course": "Biology",
+        "courseurl": "https://example.com/course/view.php?id=2",
+        "next": {"name": "Draw a cell", "type": "Assignment", "url": "https://example.com/mod/assign/view.php?id=4"},
+        "locked": null,
+        "alldone": false,
+        "done": "3 of 8 steps done",
+        "parts": [{"percent": 100}, {"percent": 33}]
+    }
+}}
+<div class="block-kenda-nextup">
+    {{#course}}<p class="mb-1"><a href="{{courseurl}}">{{{course}}}</a></p>{{/course}}
+    {{#next}}
+        <p class="block-kenda-nextup-name">{{{name}}}</p>
+        <p class="text-body-secondary">{{type}}</p>
+        <p><a class="btn btn-primary" href="{{url}}">{{#str}}continue{{/str}}<span class="visually-hidden">: {{{name}}}</span></a></p>
+    {{/next}}
+    {{#locked}}
+        <p class="block-kenda-nextup-name">{{{name}}}</p>
+        <div class="text-body-secondary mb-3">{{{reason}}}</div>
+    {{/locked}}
+    {{#alldone}}<p class="block-kenda-nextup-name">{{#str}}alldone, block_kenda_nextup{{/str}}</p>{{/alldone}}
+    <div class="block-kenda-nextup-bar" aria-hidden="true">
+        {{#parts}}<span class="block-kenda-nextup-part"><span style="width: {{percent}}%"></span></span>{{/parts}}
+    </div>
+    <p class="mb-0">{{done}}</p>
+</div>

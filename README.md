@@ -1,0 +1,62 @@
+# Kenda next step
+
+A block for Moodle with the next step in a course and how much of it is done. It belongs to the
+[Kenda theme](https://github.com/Nexterday/moodle-theme_kenda) and works with other themes, too. A hobby project, inspired by
+watching a little kid navigate a Moodle LMS.
+
+**Status:** development version 0.1.0, not ready for production.
+
+![The block Next step](docs/screenshots/block.png)
+
+## What it does
+
+- **What comes next.** The first activity that is open and not done yet, with one button to go on. On the dashboard, it is the one
+  of the course that was visited last.
+- **What is missing.** If the next activity is not open yet, the block says what has to happen first.
+- **How far it is.** One bar with a part for each unit. It only shows the progress of the person, never that of others.
+
+Teachers, and people in a course without completion tracking, do not see the block. While editing, it explains itself.
+During an attempt of a quiz it is empty.
+
+## Requirements
+
+- Moodle 5.0 to 5.3
+- PHP 8.2 or later, as required by your Moodle version
+- The Kenda theme (`theme_kenda`) and its companion plugin (`local_kenda`) have to be installed. The theme does not have to be
+  in use.
+
+## Installation
+
+1. Install the Kenda theme and `local_kenda`.
+2. Copy this plugin to `blocks/kenda_nextup` (`public/blocks/kenda_nextup` in Moodle 5.1 and later).
+3. Open **Site administration > Notifications** and follow the steps.
+
+## Using the block
+
+The block can be added to the dashboard, to courses and to activities, once on each page. It has no settings.
+
+## Capabilities
+
+| Capability | Allows to | Default roles |
+| --- | --- | --- |
+| `block/kenda_nextup:addinstance` | Add the block to a page | Teacher, manager |
+| `block/kenda_nextup:myaddinstance` | Add the block to the own dashboard | Authenticated user |
+
+## Privacy
+
+The block does not store anything. It shows the completion of activities, which Moodle keeps.
+
+## Limitations
+
+- The course needs completion tracking.
+- With the Kenda theme, the top of the dashboard already has the next step. There, the block is most useful in courses.
+
+## Contributing and support
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [SUPPORT.md](SUPPORT.md). Report security problems as described in
+[SECURITY.md](SECURITY.md).
+
+## License
+
+Copyright 2026 [Nexterday](https://github.com/Nexterday). GNU GPL v3 or later, see [LICENSE](LICENSE).
+Use at your own risk.

@@ -1,0 +1,29 @@
+.block-kenda-nextup p {
+    margin-bottom: 0.5rem;
+}
+
+.block-kenda-nextup .block-kenda-nextup-name {
+    font-size: 1.125rem;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.block-kenda-nextup-bar {
+    display: flex;
+    gap: 0.25rem;
+    margin: 1rem 0 0.5rem;
+}
+
+.block-kenda-nextup-part {
+    flex: 1;
+    height: 0.5rem;
+    overflow: hidden;
+    background-color: var(--bs-border-color);
+    border-radius: 0.25rem;
+}
+
+.block-kenda-nextup-part > span {
+    display: block;
+    height: 100%;
+    background-color: var(--bs-link-color);
+}
