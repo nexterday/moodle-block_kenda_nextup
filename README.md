@@ -1,7 +1,7 @@
 # Kenda next step
 
 A block for Moodle with the next step in a course and how much of it is done. It belongs to the
-[Kenda theme](https://github.com/Nexterday/moodle-theme_kenda) and works with other themes, too. A hobby project, inspired by
+[Kenda theme](https://github.com/Nexterday/moodle-theme_kenda) and was also tested with Boost. A hobby project, inspired by
 watching a little kid navigate a Moodle LMS.
 
 **Status:** development version 0.1.0, not ready for production.
@@ -24,6 +24,19 @@ During an attempt of a quiz it is empty.
 - PHP 8.2 or later, as required by your Moodle version
 - The Kenda theme (`theme_kenda`) and its companion plugin (`local_kenda`) have to be installed. The theme does not have to be
   in use.
+
+## Tested with
+
+On 23 December 2026, with automatic tests. "Not tested" does not mean that it fails, only that nobody has tried.
+
+| | Tested | Not tested |
+| --- | --- | --- |
+| Moodle | 5.0.12 and 5.3.2 | 5.1, 5.2 |
+| PHP | 8.3 | 8.2, 8.4 |
+| Database | MariaDB 11.4 | MySQL, PostgreSQL |
+| Browser | Firefox 162 with Moodle 5.3, Chromium 156 with Moodle 5.0, both on Linux | Safari, Edge, Chrome on Windows and macOS |
+| Device | Windows of the size of a computer and of a phone | Real phones and tablets, the Moodle app |
+| Theme | Kenda and Boost | All others |
 
 ## Installation
 

@@ -10,16 +10,14 @@
 
 .block-kenda-nextup-bar {
     display: flex;
-    gap: 0.25rem;
+    gap: 3px;
     margin: 1rem 0 0.5rem;
 }
 
 .block-kenda-nextup-part {
     flex: 1;
-    height: 0.5rem;
-    overflow: hidden;
+    height: 0.375rem;
     background-color: var(--bs-border-color);
-    border-radius: 0.25rem;
 }
 
 .block-kenda-nextup-part > span {
