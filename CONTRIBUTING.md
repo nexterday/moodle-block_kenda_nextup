@@ -39,6 +39,8 @@ The theme `theme_kenda` and the plugin `local_kenda` have to be installed as wel
 
 Everyone taking part is expected to follow the [code of conduct](CODE_OF_CONDUCT.md).
 
+What to try by hand is in the [test plan](docs/TEST_PLAN.md). Every fixed bug adds or changes a case there.
+
 ## License
 
 By contributing you agree that your work is released under the GNU GPL v3 or later, like the rest of the plugin.
