@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" role="img" aria-labelledby="t">
+<title id="t">Three steps. A student did not pass the cell quiz. Another new step, Draw a cell, is open and comes next. When it is done, the block offers the quiz again. When the quiz is passed, everything is done.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="16" y="4" width="191" height="24" fill="#ffffff"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">1 quiz not passed</text>
+<rect x="20" y="59" width="16" height="16" rx="2" fill="none" stroke="#59636e" stroke-width="2.2"/>
+<path d="M23.5 67l3.5 4 6-8" fill="none" stroke="#59636e" stroke-width="2.4"/>
+<text x="48" y="72" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">What is a cell</text>
+<rect x="20" y="87" width="16" height="16" rx="2" fill="none" stroke="#b42318" stroke-width="2.2"/>
+<path d="M24 91l8 8m0-8l-8 8" fill="none" stroke="#b42318" stroke-width="2.4"/>
+<text x="48" y="100" font-size="15" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Cell quiz</text>
+<text x="268" y="100" font-size="14" font-weight="400" fill="#b42318" text-anchor="end" xml:space="preserve">not passed</text>
+<rect x="20" y="115" width="16" height="16" rx="2" fill="none" stroke="#0f766e" stroke-width="2.2"/>
+<path d="M25 118l7 5-7 5z" fill="#0f766e"/>
+<text x="48" y="128" font-size="15" font-weight="700" fill="#0f766e" text-anchor="start" xml:space="preserve">Draw a cell</text>
+<text x="268" y="128" font-size="14" font-weight="700" fill="#0f766e" text-anchor="end" xml:space="preserve">next</text>
+<path d="M20 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M20 176h79" fill="none" stroke="#0f766e" stroke-width="9"/>
+<path d="M104 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M189 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<text x="20" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">New work that is open</text>
+<text x="20" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">comes first.</text>
+<path d="M303 147l-12-9v18z" fill="#59636e"/>
+<rect x="308" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="322" y="4" width="160" height="24" fill="#ffffff"/>
+<text x="330" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">2 a second try</text>
+<rect x="326" y="59" width="16" height="16" rx="2" fill="none" stroke="#59636e" stroke-width="2.2"/>
+<path d="M329.5 67l3.5 4 6-8" fill="none" stroke="#59636e" stroke-width="2.4"/>
+<text x="354" y="72" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">What is a cell</text>
+<rect x="326" y="87" width="16" height="16" rx="2" fill="none" stroke="#0f766e" stroke-width="2.2"/>
+<path d="M331 90l7 5-7 5z" fill="#0f766e"/>
+<text x="354" y="100" font-size="15" font-weight="700" fill="#0f766e" text-anchor="start" xml:space="preserve">Cell quiz</text>
+<text x="574" y="100" font-size="14" font-weight="700" fill="#0f766e" text-anchor="end" xml:space="preserve">next</text>
+<rect x="326" y="115" width="16" height="16" rx="2" fill="none" stroke="#59636e" stroke-width="2.2"/>
+<path d="M329.5 123l3.5 4 6-8" fill="none" stroke="#59636e" stroke-width="2.4"/>
+<text x="354" y="128" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">Draw a cell</text>
+<path d="M326 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M326 176h79" fill="none" stroke="#0f766e" stroke-width="9"/>
+<path d="M410 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M495 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M495 176h79" fill="none" stroke="#0f766e" stroke-width="9"/>
+<text x="326" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Now the block offers the</text>
+<text x="326" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">quiz again.</text>
+<path d="M609 147l-12-9v18z" fill="#59636e"/>
+<rect x="614" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="628" y="4" width="181" height="24" fill="#ffffff"/>
+<text x="636" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">3 quiz is passed</text>
+<rect x="632" y="59" width="16" height="16" rx="2" fill="none" stroke="#59636e" stroke-width="2.2"/>
+<path d="M635.5 67l3.5 4 6-8" fill="none" stroke="#59636e" stroke-width="2.4"/>
+<text x="660" y="72" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">What is a cell</text>
+<rect x="632" y="87" width="16" height="16" rx="2" fill="none" stroke="#59636e" stroke-width="2.2"/>
+<path d="M635.5 95l3.5 4 6-8" fill="none" stroke="#59636e" stroke-width="2.4"/>
+<text x="660" y="100" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">Cell quiz</text>
+<rect x="632" y="115" width="16" height="16" rx="2" fill="none" stroke="#59636e" stroke-width="2.2"/>
+<path d="M635.5 123l3.5 4 6-8" fill="none" stroke="#59636e" stroke-width="2.4"/>
+<text x="660" y="128" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">Draw a cell</text>
+<text x="632" y="156" font-size="14" font-weight="700" fill="#0f766e" text-anchor="start" xml:space="preserve">Everything is done</text>
+<path d="M632 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M632 176h79" fill="none" stroke="#0f766e" stroke-width="9"/>
+<path d="M716 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M716 176h79" fill="none" stroke="#0f766e" stroke-width="9"/>
+<path d="M801 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M801 176h79" fill="none" stroke="#0f766e" stroke-width="9"/>
+<text x="632" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">The block says so. It has</text>
+<text x="632" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">no button any more.</text>
+</g>
+</svg>

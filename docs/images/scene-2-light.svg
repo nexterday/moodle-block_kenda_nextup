@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" role="img" aria-labelledby="t">
+<title id="t">Three steps. Two steps are done and the last one, Exam review, is closed. The block names it and says: available from 12 January. On that day it opens, and the block has a button for it.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="16" y="4" width="222" height="24" fill="#ffffff"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">1 the rest is closed</text>
+<rect x="20" y="59" width="16" height="16" rx="2" fill="none" stroke="#59636e" stroke-width="2.2"/>
+<path d="M23.5 67l3.5 4 6-8" fill="none" stroke="#59636e" stroke-width="2.4"/>
+<text x="48" y="72" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">What is a cell</text>
+<rect x="20" y="87" width="16" height="16" rx="2" fill="none" stroke="#59636e" stroke-width="2.2"/>
+<path d="M23.5 95l3.5 4 6-8" fill="none" stroke="#59636e" stroke-width="2.4"/>
+<text x="48" y="100" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">Cell quiz</text>
+<rect x="20" y="115" width="16" height="16" rx="2" fill="none" stroke="#8c959f" stroke-width="2.2" stroke-dasharray="3 3"/>
+<text x="48" y="128" font-size="15" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Exam review</text>
+<text x="268" y="128" font-size="14" font-weight="400" fill="#59636e" text-anchor="end" xml:space="preserve">closed</text>
+<path d="M20 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M20 176h79" fill="none" stroke="#0f766e" stroke-width="9"/>
+<path d="M104 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M104 176h79" fill="none" stroke="#0f766e" stroke-width="9"/>
+<path d="M189 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<text x="20" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">All open work is done.</text>
+<text x="20" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">One step is still closed.</text>
+<path d="M303 147l-12-9v18z" fill="#59636e"/>
+<rect x="308" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="322" y="4" width="222" height="24" fill="#ffffff"/>
+<text x="330" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">2 the block says why</text>
+<rect x="326" y="59" width="16" height="16" rx="2" fill="none" stroke="#59636e" stroke-width="2.2"/>
+<path d="M329.5 67l3.5 4 6-8" fill="none" stroke="#59636e" stroke-width="2.4"/>
+<text x="354" y="72" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">What is a cell</text>
+<rect x="326" y="87" width="16" height="16" rx="2" fill="none" stroke="#59636e" stroke-width="2.2"/>
+<path d="M329.5 95l3.5 4 6-8" fill="none" stroke="#59636e" stroke-width="2.4"/>
+<text x="354" y="100" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">Cell quiz</text>
+<rect x="326" y="115" width="16" height="16" rx="2" fill="none" stroke="#8c959f" stroke-width="2.2" stroke-dasharray="3 3"/>
+<text x="354" y="128" font-size="15" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Exam review</text>
+<text x="574" y="128" font-size="14" font-weight="400" fill="#59636e" text-anchor="end" xml:space="preserve">closed</text>
+<text x="326" y="156" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Available from 12 January</text>
+<path d="M326 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M326 176h79" fill="none" stroke="#0f766e" stroke-width="9"/>
+<path d="M410 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M410 176h79" fill="none" stroke="#0f766e" stroke-width="9"/>
+<path d="M495 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<text x="326" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">It names the step and</text>
+<text x="326" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">what opens it.</text>
+<path d="M609 147l-12-9v18z" fill="#59636e"/>
+<rect x="614" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="628" y="4" width="140" height="24" fill="#ffffff"/>
+<text x="636" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">3 12 January</text>
+<rect x="632" y="59" width="16" height="16" rx="2" fill="none" stroke="#59636e" stroke-width="2.2"/>
+<path d="M635.5 67l3.5 4 6-8" fill="none" stroke="#59636e" stroke-width="2.4"/>
+<text x="660" y="72" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">What is a cell</text>
+<rect x="632" y="87" width="16" height="16" rx="2" fill="none" stroke="#59636e" stroke-width="2.2"/>
+<path d="M635.5 95l3.5 4 6-8" fill="none" stroke="#59636e" stroke-width="2.4"/>
+<text x="660" y="100" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">Cell quiz</text>
+<rect x="632" y="115" width="16" height="16" rx="2" fill="none" stroke="#0f766e" stroke-width="2.2"/>
+<path d="M637 118l7 5-7 5z" fill="#0f766e"/>
+<text x="660" y="128" font-size="15" font-weight="700" fill="#0f766e" text-anchor="start" xml:space="preserve">Exam review</text>
+<text x="880" y="128" font-size="14" font-weight="700" fill="#0f766e" text-anchor="end" xml:space="preserve">next</text>
+<path d="M632 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M632 176h79" fill="none" stroke="#0f766e" stroke-width="9"/>
+<path d="M716 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M716 176h79" fill="none" stroke="#0f766e" stroke-width="9"/>
+<path d="M801 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<text x="632" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">The step is open and gets</text>
+<text x="632" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">its button.</text>
+</g>
+</svg>
