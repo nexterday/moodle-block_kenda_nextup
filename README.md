@@ -8,7 +8,7 @@ one button to continue. A bar shows how much of the course is done.
 Kenda is a hobby project, inspired by watching a little kid navigate a Moodle LMS. Version 0.1.0 is a development version and
 **not ready for production**.
 
-![Figure 1. Three questions in order. Is a new step open: show the first one. Was a step not passed: offer it again. Is a step still locked: say what opens it. Otherwise everything is done.](docs/images/figure-1.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/figure-1-dark.svg"><img src="docs/images/figure-1-light.svg" width="100%" alt="Figure 1. Three questions in order. Is a new step open: show the first one. Was a step not passed: offer it again. Is a step still locked: say what opens it. If the answer is always no, everything is done."></picture>
 
 *Figure 1. The block always gives one answer. New work comes before a second try.*
 
@@ -29,11 +29,7 @@ was visited last and still has something to do.
 
 ## Design
 
-| Decision | Reason | Cost |
-|:--|:--|:--|
-| Show one step, not a list | One clear way to continue | Other open work is not named |
-| Use Moodle's completion tracking | No second record of progress | Courses without it have no block |
-| Show only the own progress | Students are not compared | Teachers see no overview here |
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/table-design-dark.svg"><img src="docs/images/table-design-light.svg" width="100%" alt="Show one step, not a list. Reason: One clear way to continue. Cost: Other open work is not named. Use Moodle&#x27;s completion tracking. Reason: No second record of progress. Cost: Courses without it have no block. Show only the own progress. Reason: Students are not compared. Cost: Teachers see no overview here."></picture>
 
 ## Scope
 
