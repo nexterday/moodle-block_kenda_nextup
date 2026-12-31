@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="t">
+<title id="t">Decision tree. A new step that is open is shown first. Otherwise a step tried without passing. Otherwise the block says what opens the first locked step. Otherwise everything is done.</title>
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" stroke="#1d1b18" stroke-width=".9"/></pattern></defs>
+<rect width="900" height="400" fill="#fbf9f3"/>
+<g font-family="Georgia,'Times New Roman',serif" fill="#1d1b18">
+<path d="M200 18L376 54L200 90L24 54z" fill="#fbf9f3" stroke="#a3241c" stroke-width="2"/>
+<text x="200" y="61" font-size="20" text-anchor="middle">Is a new step open?</text>
+<path d="M376 54H556" fill="none" stroke="#a3241c" stroke-width="2"/>
+<path d="M566 54L555 49.5L555 58.5z" fill="#a3241c"/>
+<text x="466" y="44" font-size="20" text-anchor="middle" font-style="italic" fill="#a3241c">yes</text>
+<rect x="566" y="26" width="304" height="56" fill="#fbf9f3" stroke="#a3241c" stroke-width="2"/>
+<text x="718" y="62" font-size="23" text-anchor="middle" fill="#a3241c">Show the first one</text>
+<path d="M200 90V106" fill="none" stroke="#1d1b18" stroke-width="1.4"/>
+<path d="M200 116L195.5 105L204.5 105z" fill="#1d1b18"/>
+<text x="216" y="110" font-size="20" font-style="italic">no</text>
+<path d="M200 116L376 152L200 188L24 152z" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<text x="200" y="159" font-size="20" text-anchor="middle">Was a step not passed?</text>
+<path d="M376 152H556" fill="none" stroke="#1d1b18" stroke-width="1.4"/>
+<path d="M566 152L555 147.5L555 156.5z" fill="#1d1b18"/>
+<text x="466" y="142" font-size="20" text-anchor="middle" font-style="italic">yes</text>
+<rect x="566" y="124" width="304" height="56" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<text x="718" y="160" font-size="23" text-anchor="middle">Offer it again</text>
+<path d="M200 188V204" fill="none" stroke="#1d1b18" stroke-width="1.4"/>
+<path d="M200 214L195.5 203L204.5 203z" fill="#1d1b18"/>
+<text x="216" y="208" font-size="20" font-style="italic">no</text>
+<path d="M200 214L376 250L200 286L24 250z" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<text x="200" y="257" font-size="20" text-anchor="middle">Is a step still locked?</text>
+<path d="M376 250H556" fill="none" stroke="#1d1b18" stroke-width="1.4"/>
+<path d="M566 250L555 245.5L555 254.5z" fill="#1d1b18"/>
+<text x="466" y="240" font-size="20" text-anchor="middle" font-style="italic">yes</text>
+<rect x="566" y="222" width="304" height="56" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<text x="718" y="258" font-size="23" text-anchor="middle">Say what opens it</text>
+<path d="M200 286V348H556" fill="none" stroke="#1d1b18" stroke-width="1.4"/>
+<path d="M566 348L555 343.5L555 352.5z" fill="#1d1b18"/>
+<text x="216" y="336" font-size="20" font-style="italic">no</text>
+<rect x="566" y="320" width="304" height="56" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<text x="718" y="356" font-size="23" text-anchor="middle">Everything is done</text>
+</g>
+</svg>
