@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="t">
+<title id="t">Three questions in order. Is a new step open: show the first one. Was a step not passed: offer it again. Is a step still locked: say what opens it. If the answer is always no, everything is done.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<text x="2" y="40" font-size="17" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">1</text>
+<text x="32" y="40" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Is a new step open?</text>
+<path d="M296 34H549" fill="none" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="9 6"/>
+<path d="M560 34l-12-6v12z" fill="#0f766e"/>
+<text x="428.0" y="18" font-size="15" font-weight="700" fill="#0f766e" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="572" y="10" width="326" height="48" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="594" y="40" font-size="17" font-weight="700" fill="#0f766e" text-anchor="start" xml:space="preserve">Show the first one</text>
+<path d="M42 54V87" fill="none" stroke="#59636e" stroke-width="2.4" stroke-dasharray="9 6"/>
+<path d="M42 98l-6 -12h12z" fill="#59636e"/>
+<text x="60" y="82" font-size="15" font-weight="700" fill="#59636e" text-anchor="start" xml:space="preserve">no</text>
+<text x="2" y="126" font-size="17" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">2</text>
+<text x="32" y="126" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Was a step not passed?</text>
+<path d="M296 120H549" fill="none" stroke="#59636e" stroke-width="2.4" stroke-dasharray="9 6"/>
+<path d="M560 120l-12-6v12z" fill="#59636e"/>
+<text x="428.0" y="104" font-size="15" font-weight="700" fill="#59636e" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="572" y="96" width="326" height="48" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<text x="594" y="126" font-size="17" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Offer it again</text>
+<path d="M42 140V173" fill="none" stroke="#59636e" stroke-width="2.4" stroke-dasharray="9 6"/>
+<path d="M42 184l-6 -12h12z" fill="#59636e"/>
+<text x="60" y="168" font-size="15" font-weight="700" fill="#59636e" text-anchor="start" xml:space="preserve">no</text>
+<text x="2" y="212" font-size="17" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">3</text>
+<text x="32" y="212" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Is a step still locked?</text>
+<path d="M296 206H549" fill="none" stroke="#59636e" stroke-width="2.4" stroke-dasharray="9 6"/>
+<path d="M560 206l-12-6v12z" fill="#59636e"/>
+<text x="428.0" y="190" font-size="15" font-weight="700" fill="#59636e" text-anchor="middle" xml:space="preserve">yes</text>
+<rect x="572" y="182" width="326" height="48" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<text x="594" y="212" font-size="17" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Say what opens it</text>
+<path d="M42 226V292H549" fill="none" stroke="#59636e" stroke-width="2.4" stroke-dasharray="9 6"/>
+<path d="M560 292l-12-6v12z" fill="#59636e"/>
+<text x="60" y="254" font-size="15" font-weight="700" fill="#59636e" text-anchor="start" xml:space="preserve">no</text>
+<rect x="572" y="268" width="326" height="48" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<text x="594" y="298" font-size="17" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Everything is done</text>
+</g>
+</svg>
