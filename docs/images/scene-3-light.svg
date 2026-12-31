@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" role="img" aria-labelledby="t">
+<title id="t">Three steps. The cell quiz is next. A teacher hides the quiz to change it. The student gets the step after it, Draw a cell, and the block does not name the quiz.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="16" y="4" width="201" height="24" fill="#ffffff"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">1 the quiz is next</text>
+<rect x="20" y="59" width="16" height="16" rx="2" fill="none" stroke="#59636e" stroke-width="2.2"/>
+<path d="M23.5 67l3.5 4 6-8" fill="none" stroke="#59636e" stroke-width="2.4"/>
+<text x="48" y="72" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">What is a cell</text>
+<rect x="20" y="87" width="16" height="16" rx="2" fill="none" stroke="#0f766e" stroke-width="2.2"/>
+<path d="M25 90l7 5-7 5z" fill="#0f766e"/>
+<text x="48" y="100" font-size="15" font-weight="700" fill="#0f766e" text-anchor="start" xml:space="preserve">Cell quiz</text>
+<text x="268" y="100" font-size="14" font-weight="700" fill="#0f766e" text-anchor="end" xml:space="preserve">next</text>
+<rect x="20" y="115" width="16" height="16" rx="2" fill="none" stroke="#8c959f" stroke-width="2.2"/>
+<text x="48" y="128" font-size="15" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Draw a cell</text>
+<path d="M20 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M20 176h79" fill="none" stroke="#0f766e" stroke-width="9"/>
+<path d="M104 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M189 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<text x="20" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">The student has not</text>
+<text x="20" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">started it yet.</text>
+<path d="M303 147l-12-9v18z" fill="#59636e"/>
+<rect x="308" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="322" y="4" width="201" height="24" fill="#ffffff"/>
+<text x="330" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">2 teacher hides it</text>
+<rect x="326" y="59" width="16" height="16" rx="2" fill="none" stroke="#59636e" stroke-width="2.2"/>
+<path d="M329.5 67l3.5 4 6-8" fill="none" stroke="#59636e" stroke-width="2.4"/>
+<text x="354" y="72" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">What is a cell</text>
+<rect x="326" y="87" width="16" height="16" rx="2" fill="none" stroke="#8c959f" stroke-width="2.2"/>
+<text x="354" y="100" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" text-decoration="line-through" xml:space="preserve">Cell quiz</text>
+<text x="574" y="100" font-size="14" font-weight="400" fill="#59636e" text-anchor="end" xml:space="preserve">hidden</text>
+<rect x="326" y="115" width="16" height="16" rx="2" fill="none" stroke="#8c959f" stroke-width="2.2"/>
+<text x="354" y="128" font-size="15" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Draw a cell</text>
+<path d="M326 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M326 176h79" fill="none" stroke="#0f766e" stroke-width="9"/>
+<path d="M410 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M495 176h79" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<text x="326" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">The quiz has a mistake</text>
+<text x="326" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">and has to be changed.</text>
+<path d="M609 147l-12-9v18z" fill="#59636e"/>
+<rect x="614" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="628" y="4" width="191" height="24" fill="#ffffff"/>
+<text x="636" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">3 student goes on</text>
+<rect x="632" y="59" width="16" height="16" rx="2" fill="none" stroke="#59636e" stroke-width="2.2"/>
+<path d="M635.5 67l3.5 4 6-8" fill="none" stroke="#59636e" stroke-width="2.4"/>
+<text x="660" y="72" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">What is a cell</text>
+<path d="M632 95H764" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 6"/>
+<rect x="632" y="115" width="16" height="16" rx="2" fill="none" stroke="#0f766e" stroke-width="2.2"/>
+<path d="M637 118l7 5-7 5z" fill="#0f766e"/>
+<text x="660" y="128" font-size="15" font-weight="700" fill="#0f766e" text-anchor="start" xml:space="preserve">Draw a cell</text>
+<text x="880" y="128" font-size="14" font-weight="700" fill="#0f766e" text-anchor="end" xml:space="preserve">next</text>
+<path d="M632 176h122" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M632 176h122" fill="none" stroke="#0f766e" stroke-width="9"/>
+<path d="M758 176h122" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 5"/>
+<text x="632" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">The step after it is next.</text>
+<text x="632" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">The quiz is not named.</text>
+</g>
+</svg>
